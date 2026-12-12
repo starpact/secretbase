@@ -309,7 +309,7 @@ vim.schedule(function()
         python = { "ruff_format" },
         sh = { "shfmt" },
         terraform = { "terraform_fmt" },
-        toml = { "taplo" },
+        toml = { "oxfmt" },
         typescript = { "oxfmt" },
         typescriptreact = { "oxfmt" },
         yaml = { "oxfmt" },

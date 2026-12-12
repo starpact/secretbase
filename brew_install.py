@@ -70,7 +70,6 @@ formula_packages = [
     "shfmt",
     "starship",
     "stylua",
-    "taplo",
     "tealdeer",
     "tmux",
     "tokei",
