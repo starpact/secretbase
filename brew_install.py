@@ -53,6 +53,7 @@ formula_packages = [
     "make",
     "ninja",
     "node",
+    "nvim",
     "oxfmt",
     "oxlint",
     "pi-coding-agent",
@@ -103,7 +104,7 @@ cask_packages = [
 
 if (hostname := socket.gethostname()) == "yhjs-MacBook-Pro.local":
     formula_packages += ["platformio"]
-    cask_packages += ["telegram-desktop", "antigravity"]
+    cask_packages += ["antigravity", "antigravity-cli", "google-gemini", "telegram-desktop"]
 elif hostname.startswith("IT"):
     formula_packages += ["lab", "hashicorp/tap/terraform"]
 
