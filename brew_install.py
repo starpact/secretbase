@@ -104,7 +104,7 @@ cask_packages = [
 
 if (hostname := socket.gethostname()) == "yhjs-MacBook-Pro.local":
     formula_packages += ["platformio"]
-    cask_packages += ["antigravity", "antigravity-cli", "google-gemini", "telegram-desktop"]
+    cask_packages += ["antigravity", "antigravity-cli", "telegram-desktop"]
 elif hostname.startswith("IT"):
     formula_packages += ["lab", "hashicorp/tap/terraform"]
 
