@@ -33,7 +33,6 @@ formula_packages = [
     "fzf",
     "gh",
     "git",
-    "glab",
     "go",
     "goimports",
     "golangci-lint",
@@ -106,7 +105,7 @@ if (hostname := socket.gethostname()) == "yhjs-MacBook-Pro.local":
     formula_packages += ["platformio"]
     cask_packages += ["antigravity", "antigravity-cli", "telegram-desktop"]
 elif hostname.startswith("IT"):
-    formula_packages += ["lab", "hashicorp/tap/terraform"]
+    formula_packages += ["glab", "hashicorp/tap/terraform"]
 
 
 if __name__ == "__main__":
