@@ -99,6 +99,7 @@ cask_packages = [
     "scroll-reverser",
     "session-manager-plugin",
     "snipaste",
+    "t3-code",
 ]
 
 if (hostname := socket.gethostname()) == "yhjs-MacBook-Pro.local":
