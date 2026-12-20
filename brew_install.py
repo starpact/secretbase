@@ -44,7 +44,6 @@ formula_packages = [
     "hurl",
     "hyperfine",
     "jq",
-    "just",
     "lima",
     "lld",
     "llvm",
@@ -100,7 +99,6 @@ cask_packages = [
     "scroll-reverser",
     "session-manager-plugin",
     "snipaste",
-    "t3-code",
 ]
 
 if (hostname := socket.gethostname()) == "yhjs-MacBook-Pro.local":
