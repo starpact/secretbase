@@ -44,6 +44,7 @@ formula_packages = [
     "hurl",
     "hyperfine",
     "jq",
+    "just",
     "lima",
     "lld",
     "llvm",
