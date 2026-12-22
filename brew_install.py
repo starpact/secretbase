@@ -8,7 +8,6 @@ formula_packages = [
     "bash",
     "bash-completion@2",
     "bat",
-    "biome",
     "buf",
     "cargo-binstall",
     "cargo-expand",
