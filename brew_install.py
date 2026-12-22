@@ -13,6 +13,7 @@ formula_packages = [
     "cargo-binstall",
     "cargo-expand",
     "cargo-outdated",
+    "cargo-shear",
     "ccache",
     "checkstyle",
     "cmake",
