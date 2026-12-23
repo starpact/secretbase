@@ -10,6 +10,7 @@ link_files = [
     (".bashrc", "~/.bashrc"),
     ("alacritty.toml", "~/.config/alacritty/alacritty.toml"),
     ("nvim", "~/.config/nvim"),
+    ("rex", "~/.config/rex"),
     ("tmux", "~/.config/tmux"),
     ("scripts/urldecode.py", "~/.local/bin/urldecode.py"),
     ("scripts/urlencode.py", "~/.local/bin/urlencode.py"),
