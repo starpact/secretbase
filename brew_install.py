@@ -96,6 +96,7 @@ cask_packages = [
     "font-recursive-mono-nerd-font",
     "manico",
     "rectangle",
+    "rex-app",
     "scroll-reverser",
     "session-manager-plugin",
     "snipaste",
