@@ -95,6 +95,7 @@ cask_packages = [
     "font-jetbrains-mono-nerd-font",
     "font-recursive-mono-nerd-font",
     "manico",
+    "pi-roam",
     "rectangle",
     "rex-app",
     "scroll-reverser",
