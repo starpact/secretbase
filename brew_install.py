@@ -86,6 +86,7 @@ formula_packages = [
 ]
 
 cask_packages = [
+    "antigravity",
     "chatgpt",
     "claude",
     "codex",

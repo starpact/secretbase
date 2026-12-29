@@ -485,21 +485,29 @@ vim.schedule(function()
 
   do
     vim.g["test#custom_strategies"] = {
-      tmux_pane = function(cmd)
-        local function send_command()
-          vim.system({ "tmux", "send-key", "-t", ".2", cmd .. "\n" })
+      rex_pane = function(cmd)
+        local current = vim.env.REX_BLOCK
+        if not current then return end
+        local function send(block_id)
+          vim.system({ "rex", "send", "-b", block_id, "--", cmd .. "\r" })
         end
-        vim.system({ "tmux", "list-panes" }, nil, function(ret)
-          if ret.stdout:find("\n") == ret.stdout:len() then
-            vim.system({ "tmux", "split-window" }, nil, send_command)
-          else
-            send_command()
+        vim.system({ "rex", "block", "ls", "--json" }, nil, function(ret)
+          local blocks = vim.json.decode(ret.stdout).blocks
+          local window_id
+          for _, b in ipairs(blocks) do
+            if b.block_id == current then window_id = b.window_id end
           end
+          for _, b in ipairs(blocks) do
+            if b.window_id == window_id and b.block_id ~= current then return send(b.block_id) end
+          end
+          vim.system({ "rex", "split", "-b", current, "--split=below", "--focus=false", "--json" }, nil, function(r)
+            send(vim.json.decode(r.stdout).block_ids[1])
+          end)
         end)
       end,
     }
 
-    vim.g["test#strategy"] = "tmux_pane"
+    vim.g["test#strategy"] = "rex_pane"
 
     vim.g["test#go#runner"] = "gotest"
     vim.g["test#go#gotest#options"] = "-v --count=1"
