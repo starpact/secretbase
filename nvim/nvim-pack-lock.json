@@ -5,11 +5,11 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "diffview.nvim": {
-      "rev": "bd009146a1128313ebe06a5e4884b4c00ef3931c",
+      "rev": "8aeaf0f59538ad469671eaba39b550748e092b3d",
       "src": "https://github.com/dlyongemallo/diffview.nvim"
     },
     "fzf-lua": {
-      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
+      "rev": "14d424a8b8a1deae8fa85f2c19c75a01a09b9cb8",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
-      "rev": "33948e31a38c921755a24f0b9edfdce29d257482",
+      "rev": "799ee3486d9d11f809252d3674a621964c91d9c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
