@@ -6,6 +6,7 @@ export LANG="en_US.UTF-8"
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 export PATH="\
+$HOME/Library/Application Support/mbx/bin:\
 $HOME/.local/bin:\
 /opt/homebrew/opt/rustup/bin:\
 $HOME/.cargo/bin:\
