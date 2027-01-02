@@ -22,10 +22,3 @@ fi
 if [[ -r ~/.private ]]; then
     source ~/.private
 fi
-
-if [[ -n "$REX_BLOCK" ]]; then
-  _rex_clear_viewport() {
-    printf '\e[H\e[22J'
-  }
-  bind -x '"\C-l": _rex_clear_viewport'
-fi
